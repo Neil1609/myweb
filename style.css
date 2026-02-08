@@ -1,0 +1,99 @@
+body {
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* PASSWORD SCREEN */
+.password-screen {
+    background: white;
+    max-width: 400px;
+    padding: 25px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+.password-screen input {
+    width: 80%;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+.password-screen button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+.her-photo {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.title {
+    color: #d63384;
+}
+
+.message {
+    font-size: 18px;
+    color: #444;
+}
+
+.question {
+    color: #c9184a;
+    font-size: 24px;
+}
+
+.buttons button {
+    padding: 12px 25px;
+    font-size: 18px;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background: #adb5bd;
+    color: white;
+    position: absolute;
+}
+
+.reply {
+    font-size: 22px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #d00000;
+}
